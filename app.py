@@ -10,13 +10,13 @@ def multiply(a,b):
 
 class TestCalculator(unittest.TestCase):
   def test_add(self):
-    self.assertEqual(add(5,10),15)
+    self.assertEqual(add(5,20),25)
 
   def test_subtract(self):
     self.assertEqual(subtract(30,10),20)
 
   def test_multiply(self):
-    self.asssertEqual(multiply(5,4),20)
+    self.assertEqual(multiply(5,4),20)
 
 if __name__=="__main__" :
   print("test Calculator")
