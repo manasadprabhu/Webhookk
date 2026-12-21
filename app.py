@@ -20,7 +20,7 @@ class TestCalculator(unittest.TestCase):
 
 if __name__=="__main__" :
   print("test Calculator")
-  print("Addition:",add(20,20))
+  print("Addition:",add(5,20))
   print("Subtraction:",subtract(30,10))
   print("Multiplication:",multiply(5,4))
   print("Executing automated test")
