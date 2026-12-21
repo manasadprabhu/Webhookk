@@ -24,7 +24,7 @@ pipeline{
       }
     }
   }
-  posts{
+  post{
     success{
       echo 'CI integration is successfull'
     }
